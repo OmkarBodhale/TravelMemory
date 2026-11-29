@@ -465,7 +465,3 @@ Then check the console in `us-east-1`: no running instances, no NAT Gateways, no
 
 ---
 
-## 13. Credits
-
-- Application: [TravelMemory](https://github.com/UnpredictablePrashant/TravelMemory) by UnpredictablePrashant
-- Built as part of the Hero Vired DevOps Program by [dhanacodes24](https://github.com/dhanacodes24)
