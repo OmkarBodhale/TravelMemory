@@ -1,6 +1,6 @@
 ---
 # ---- Application ----
-app_repo: "https://github.com/UnpredictablePrashant/TravelMemory.git"
+app_repo: "https://github.com/OmkarBodhale/TravelMemory.git"
 app_branch: main
 app_dir: /opt/travelmemory
 backend_port: 3001
